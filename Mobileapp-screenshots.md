@@ -36,3 +36,22 @@
 
 <img src="https://github.com/user-attachments/assets/cf06a89a-2087-441c-a10d-9dc9e71915d7" width="500" alt="My Requests Screen" >
 
+***
+
+
+
+## **Profile**
+
+
+<img  alt="profile" src="https://github.com/user-attachments/assets/593ac8cb-5a56-428f-91a4-a95ff708c71f" width="500">
+
+
+***
+
+## **Edit Profile**
+
+<img  alt="EditProfile" src="https://github.com/user-attachments/assets/33b707a0-c728-41cf-8c38-388ca96fd1b6" width="500">
+
+
+
+
