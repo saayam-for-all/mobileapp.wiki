@@ -5,24 +5,33 @@
 ## **Landing Screen**
 
 
-<img src="https://github.com/user-attachments/assets/a4dbcdf8-6074-482d-b649-66d1b09a56cf" width="500" alt="Landing Screen" > |
+<img src="https://github.com/user-attachments/assets/0abf3443-a500-4856-aebe-f9ef01c0883f" width="500" alt="Landing Screen" > |
+
 
 ***
 
 ## **Signup Screen**
 
 
- <img src="https://github.com/user-attachments/assets/fdbeab77-efab-47ab-9fdb-9a277d7b3604" width="500" alt="Signup Screen" > 
+ <img src="https://github.com/user-attachments/assets/0b47ce76-4d4f-4105-bdfb-6d23526ed6c9" width="500" alt="Signup Screen" > 
 
 ***
 
-## **Signin Screen**
+## **Sign in Screen**
 
- <img src="https://github.com/user-attachments/assets/73ead2cc-869a-4c05-aa91-af3b0e4005e3" width="500" alt="Signin Screen" >
+ <img src="https://github.com/user-attachments/assets/83cf922b-7f07-4458-905d-18a492bfb2f5" width="500" alt="Signin Screen" >
 
 
 ***
 
+***
+
+## **Forgot Password**
+
+<img src="https://github.com/user-attachments/assets/f7028110-2220-4e15-81ac-557162982d46" width="500" alt="Forgot Password" >
+
+
+***
 ## **Dashboard Screen**
 
 <img src="https://github.com/user-attachments/assets/e61f524d-9ce5-4159-980b-4d8f89bcb064" width="500" alt="Dashboard Screen" >
