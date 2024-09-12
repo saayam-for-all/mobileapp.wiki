@@ -9,7 +9,7 @@
 
 ***
 
-## **Registration Screen**
+## **Signup Screen**
 
 
  <img src="https://github.com/user-attachments/assets/fdbeab77-efab-47ab-9fdb-9a277d7b3604" width="500" alt="Signup Screen" > 
