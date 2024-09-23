@@ -34,8 +34,7 @@
 ***
 ## **Dashboard Screen**
 
-![Simulator Screenshot - iPhone 15 Pro - 2024-09-23 at 10 18 07](https://github.com/user-attachments/assets/a07beb77-17aa-438e-b004-7a891c1de2bb)
-
+<img src="https://github.com/user-attachments/assets/a07beb77-17aa-438e-b004-7a891c1de2bb" width="500" alt="Dashboard Screen" >
 
 
 ***
