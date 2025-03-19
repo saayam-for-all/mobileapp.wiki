@@ -9,7 +9,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 
 Guidelines for Documentation:
 
-Date & Time: Every Thursday 12:00 PM Pacific Time (US and Canada)
+Date & Time: UX Team Meetings - Tuesday (BiWeekly) 2:00 PM Pacific Time (US and Canada)
 
 Attendees: [List of attendees]
 
