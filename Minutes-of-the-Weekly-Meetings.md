@@ -9,7 +9,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 
 Guidelines for Documentation:
 
-Date & Time: Thursday 3PM PST
+Date & Time: Thursday 12 PM PST
 
 Attendees: [List of attendees]
 
