@@ -13,6 +13,6 @@ Date & Time: 20th March 2025 Thursday 12 PM (Pacific Time) PST
 
 Attendees: Rashmi, Sonal (Prakhar, Shenghan shared updated offline)
 
-Topics Discussed: Reviewed the tracker and updated the issues and moved to current category after reviewing with Rashmi
+Topics Discussed: Reviewed the tracker and updated issues, moving them to the current category after discussion with Rashmi.
 
-Action Items: Few of the requests are done and Harish is testing everything, and few of the requests are in Backlog where the Dev team is waiting for the data. 
+Action Items: Several requests have been completed, and Harish is handling the testing. Some requests remain in the Backlog, as the Dev team is waiting for the required data.
