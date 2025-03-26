@@ -8,7 +8,8 @@ The minutes of each meeting will be documented and uploaded to the respective re
 This documentation is publicly visible to maintain openness and facilitate collaboration.
 
 ---
-### Guidelines for Documentation:
+<details>
+<summary>Meeting Summary</summary>
 
 Date & Time: 20th March 2025 Thursday 12 PM (Pacific Time) PST
 ---
