@@ -14,7 +14,7 @@ Date & Time: 20th March 2025 Thursday 12 PM (Pacific Time) PST
 ---
 ### Attendees: 
 
-Rashmi, Sonal (Prakhar, Shenghan shared updated offline)
+- Rashmi, Sonal (Prakhar, Shenghan shared updated offline)
 
 ### Topics Discussed: 
 - Reviewed the tracker and updated issues, moving them to the current category after discussion with Rashmi.
