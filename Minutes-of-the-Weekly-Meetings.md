@@ -6,14 +6,13 @@ This document serves as a structured record of our weekly meetings, capturing ke
 **Scope & Accessibility:**
 The minutes of each meeting will be documented and uploaded to the respective repository’s Wiki tab for easy reference.
 This documentation is publicly visible to maintain openness and facilitate collaboration.
----
 
+---
 ## Table of Contents  
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.   
 
 ---
 
----
 <details>
 <summary>Meeting Summary</summary>
 
