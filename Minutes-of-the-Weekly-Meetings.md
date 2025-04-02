@@ -16,14 +16,16 @@ This documentation is publicly visible to maintain openness and facilitate colla
 <details>
 <summary>Meeting Summary</summary>
 
-Date & Time: 20th March 2025 Thursday 12 PM (Pacific Time) PST
+Date & Time: 27th March 2025 Thursday 12 PM (Pacific Time) PST
 ---
 ### Attendees: 
 
-- Rashmi, Sonal (Prakhar, Shenghan shared updated offline)
+- Rashmi, Manoj, Sanskar (Shenghan shared updated offline)
 
 ### Topics Discussed: 
 - Reviewed the tracker and updated issues, moving them to the current category after discussion with Rashmi.
 
 ### Action Items: 
-- Several requests have been completed, and Harish is handling the testing. Some requests remain in the Backlog, as the Dev team is waiting for the required data.
+- Harish found some bugs while testing and he is going to discuss with team to fix
+- Sanskar has joined the team as PM, given him a detailed walk through.
+- Rashmi will be discussing with UX team about color scheme we are using
