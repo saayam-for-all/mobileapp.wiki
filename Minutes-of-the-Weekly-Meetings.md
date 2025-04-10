@@ -14,6 +14,25 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ---
 
 <details>
+<summary>Meeting Summary - 4/10/2025</summary>
+
+### Time:  
+- 12 AM - 11:20 AM (20 minutes) 
+
+### Meeting Lead:  
+- Manoj Mullapudi
+
+### Attendees:  
+- Rashmi 
+- Sanskar Joshi
+- Shenghan
+
+### Topics Discussed:     
+   - **Progress:** Rashmi has fixed the bugs in code, Shenghan closed his current issue and taking up new one
+   - **Challenges/Blockers:** nothing
+---
+
+<details>
 <summary>Meeting Summary - 4/03/2025</summary>
 
 ### Time:  
