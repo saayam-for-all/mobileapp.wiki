@@ -17,7 +17,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 <summary>Meeting Summary - 4/17/2025</summary>
 
 ### Time:  
-- 12 AM - 12:20AM (20 minutes) 
+- 12 PM - 12:20PM (20 minutes) 
 
 ### Meeting Lead:  
 - Rashmi
@@ -29,6 +29,25 @@ This documentation is publicly visible to maintain openness and facilitate colla
    - **Progress:** Rashmi provided updates on the issues, and the project tracker has been updated accordingly.
    - **Actions:** The developed features need to be assigned and tested.
    - **Challenges/Blockers:** nothing
+---
+<details>
+<summary>Meeting Summary - 4/10/2025</summary>
+
+### Time:  
+- 12 PM - 12:20 PM (20 minutes) 
+
+### Meeting Lead:  
+- Manoj Mullapudi
+
+### Attendees:  
+- Rashmi 
+- Sanskar Joshi
+- Shenghan
+
+### Topics Discussed:     
+   - **Progress:** Rashmi has resolved the bugs and will begin working on new issues. Shenghan has completed the API integration.
+   - **Challenges/Blockers:** Nothing
+
 ---
 
 <details>
