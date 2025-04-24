@@ -14,6 +14,27 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ---
 
 <details>
+<summary>Meeting - 4/24/2025</summary>
+
+### Time:  
+- 11 AM - 11:20 AM (20 minutes) 
+
+
+### Meeting Lead:  
+- Manoj Mullappudi
+
+### Attendees:  
+- Shenghan
+- Rashmi
+- Manoj Mullapudi
+
+### Topics Discussed:
+
+- Rashmi and Shenghan are working on the issues as assigned and no other blockers right now
+
+---
+
+<details>
 <summary>Meeting Summary - 4/17/2025</summary>
 
 ### Time:  
