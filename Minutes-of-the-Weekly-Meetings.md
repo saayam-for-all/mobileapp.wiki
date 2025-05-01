@@ -31,7 +31,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 
 ### Topics Discussed:
 
-- Assigned tasks to Harish for texting, no other blockers 
+- Assigned tasks to Harish for testing, no other blockers 
 
 ---
 
