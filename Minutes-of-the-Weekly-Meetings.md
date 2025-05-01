@@ -14,7 +14,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ---
 
 <details>
-<summary>Meeting - 1/05/2025</summary>
+<summary>Meeting - 5/01/2025</summary>
 
 ### Time:  
 - 11 AM - 11:26 AM (26 minutes) 
