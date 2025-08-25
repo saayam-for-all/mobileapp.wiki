@@ -9,8 +9,51 @@ This documentation is publicly visible to maintain openness and facilitate colla
 
 ---
 ## Table of Contents  
-- Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.   
+- Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.  
+ 
+---
+<details>
+<summary>Meeting - 08/14/2025</summary>
 
+### Time:  
+- 12 AM - 12:20 AM (20 minutes) 
+
+
+### Meeting Lead:  
+- Sanskar Joshi
+
+### Attendees:  
+- Shenghan
+- Rashmi
+- Sanskar Joshi
+
+### Topics Discussed:
+- Onboarded new Project Manager
+- Rashmi clarified the concerns.
+- Updated project kanban board
+- No other blockers
+---
+<details>
+<summary>Meeting - 08/07/2025</summary>
+
+### Time:  
+- 12 AM - 12:20 AM (20 minutes) 
+
+
+### Meeting Lead:  
+- Sanskar Joshi
+
+### Attendees:  
+- Shenghan
+- Rashmi
+- Sanskar Joshi
+- Deepak Polemoni
+
+### Topics Discussed:
+
+- Assigned tasks to Harish for testing
+- Updated Project Kanban Board
+- No Other Blockers 
 ---
 
 <details>
