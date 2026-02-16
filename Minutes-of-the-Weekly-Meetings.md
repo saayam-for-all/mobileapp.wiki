@@ -33,7 +33,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 <details>
 <summary>Meeting - 08/21/2025</summary>
 
-### Time:  
+### Time: 
 - 12 AM - 12:20 AM (20 minutes) 
 
 
