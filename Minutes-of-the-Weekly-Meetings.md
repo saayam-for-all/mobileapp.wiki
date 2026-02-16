@@ -72,7 +72,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 - Onboarded new Project Manager
 - Rashmi clarified the concerns.
 - Updated project kanban board
-- No other blockers
+- No other blocker
 ---
 <details>
 <summary>Meeting - 08/07/2025</summary>
