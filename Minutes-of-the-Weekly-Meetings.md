@@ -10,6 +10,7 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ---
 ## Table of Contents  
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.
+- Meeting notes
  <details>
 <summary>Meeting - 10/16/2025</summary>
 
