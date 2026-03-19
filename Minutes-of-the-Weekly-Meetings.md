@@ -12,6 +12,34 @@ This documentation is publicly visible to maintain openness and facilitate colla
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.
 
 <details>
+<summary>Meeting - 03/12/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Akash
+- Drashti
+
+### Topics Discussed:
+- Akash shared update on completing **profile image upload functionality** and implementing a new related page.
+- Discussion on Android build issues related to **Jetifier** and JVM memory configuration; Jetifier was added as a workaround based on Stack Overflow guidance.
+- Without Jetifier, builds require higher JVM memory allocation (up to 4GB), indicating dependency-related build instability.
+- Concern raised about committing Android build-related files to the repository; team agreed to investigate alternative solutions instead of keeping build artifacts.
+- Akash suspects the issue may be linked to earlier **localization/internationalization changes**.
+- John and Akash will further debug the issue and share references (e.g., Stack Overflow solution) for deeper analysis.
+- No additional major updates; meeting concluded with follow-up on repository access and ongoing debugging.
+
+---
+</details>
+
+
+<details>
 <summary>Meeting - 03/05/2026</summary>
 
 ### Time:
