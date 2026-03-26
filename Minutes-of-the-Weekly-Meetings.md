@@ -11,6 +11,32 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ## Table of Contents  
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.
 
+
+<details>
+<summary>Meeting - 03/19/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- Drashti confirmed that all previous meeting notes have been updated and added to the Wiki up to the latest meeting.
+- John confirmed that issues related to the **test plan** have been fixed.
+- Rashmi plans to upgrade her system from **Windows 8 to Windows 11**, which may temporarily delay testing activities.
+- John is currently working on the **admin panel/dashboard implementation**.
+- Discussion on dashboard access and visibility across roles such as **beneficiary and volunteer**.
+- Current system does not enforce **RBAC (Role-Based Access Control)**, allowing all users to view dashboards; this was intentionally disabled earlier.
+- Team agreed that RBAC will be implemented later after completing core features, APIs, and testing.
+
+</details>
+
 <details>
 <summary>Meeting - 03/12/2026</summary>
 
