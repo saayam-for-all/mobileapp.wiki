@@ -11,6 +11,320 @@ This documentation is publicly visible to maintain openness and facilitate colla
 ## Table of Contents  
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.
 
+<details>
+<summary>Meeting - 07/02/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- Drashtii followed up with Karthik regarding meeting attendance. Although he confirmed he would join, he was unable to attend. Another new contributor is still completing the Mobile App development environment setup due to Mac-related issues.
+- John provided updates on Tasks 292 and 293, confirming that both tasks have been completed. 
+- John demonstrated the newly implemented pagination feature for request lists, currently available for the Admin view and ready for future extension to other request screens. 
+- Team reviewed the implementation of Create Help Request location handling using OpenStreetMap integration. 
+- Discussion identified an issue where some locations cannot be selected or modified after being entered. The team agreed that users should be able to manually edit the location field if the desired location is not found. 
+- John agreed to update the location input to allow manual editing while retaining the map-based search functionality. 
+- Team confirmed that the overall location feature is functioning correctly apart from the manual editing limitation.
+- Rashmi shared that her primary focus remains on the Web Application and providing support for Java backend tasks when needed.
+- Rashmi informed the team that she may be unavailable for the following week's meeting due to other commitments and will notify the group if she cannot attend.
+- No major blockers were reported, and the meeting concluded with plans to continue refining request creation and location functionality.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 06/25/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- Rashmi shared that she contacted additional Web App developers to encourage participation in the Mobile App meetings, although attendance remains limited
+- John confirmed completion of Task 288 and demonstrated the latest Mobile App implementation, including the updated My Requests screen and request management features. 
+- Team reviewed the implementation of pagination for request lists using backend page and size parameters, with plans to support infinite scrolling or page-based loading in the mobile UI. 
+- John explained that the mobile application currently displays only the first page of request data and discussed enhancing navigation for large datasets similar to the Web Application. 
+- Team discussed Create Help Request enhancements, including support for editing request information and future improvements to request location handling. 
+- Discussion on replacing the current free-text location field with a more structured location solution once backend APIs are updated, while temporarily continuing to use address strings. 
+- John demonstrated additional Mobile App UI updates and confirmed that most new screens closely mirror the Web Application while remaining optimized for mobile devices. 
+- Team reviewed pending API issues affecting request updates and noted that some save operations still require backend fixes before final validation. 
+- Drashti reminded the team to respond to the participation poll and announced an upcoming engineering Q&A session covering AWS Lambda and backend development topics. 
+- Team discussed continued efforts to recruit QA testers and additional developers, along with cleaning inactive members from the Mobile App communication group once administrative permissions are updated. 
+
+---
+</details>
+
+<details>
+<summary>Meeting - 06/11/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+- Karthik
+
+### Topics Discussed:
+- Team welcomed Karthik as a new Mobile App developer and discussed the onboarding process.
+- John provided an update on Task 288, confirming completion of the assigned API integration work.
+- Team reviewed the current beginner task and agreed that Task 290 should become the primary onboarding task for new developers, replacing the older setup task where appropriate.
+- John explained the Mobile App development environment setup, including installing the Expo framework, configuring Android/iOS simulators, and offered to assist Karthik during the setup process.
+- Karthik was encouraged to contact John directly or use the team WhatsApp group if any issues arise while completing the onboarding task.
+- Team discussed migrating day-to-day communication from WhatsApp to Slack, and John agreed to add Rashmi and Karthik to the Mobile App Slack workspace.
+- John clarified that the Mobile App will not implement the administrative analytics dashboards and graph-based reports, as those features are better suited for the web application.
+- Team agreed that the Mobile App will focus on essential administrator functionality, including Beneficiary Dashboard, Volunteer Dashboard, request history, and user-facing features, while excluding infrastructure and analytics dashboards.
+- Karthik will begin working on the onboarding task and continue contributing after completing the environment setup.
+- No major blockers were reported, and the meeting concluded with plans to continue onboarding new contributors and simplifying Mobile App scope.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 06/04/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- Rashmi provided an update on coordinating Mobile App activities alongside ongoing Web App support and continued tracking of project issues.
+- Team discussed pending backend API updates related to country codes and personal information, noting that changes to database values may require API modifications before frontend integration.
+- Discussion on the integration status of Profile Skills, My Requests, and Request Details APIs, with emphasis on replacing hard-coded request information with dynamic data retrieved using Request ID and User ID.
+- Team confirmed that additional request fields are still pending from the backend before the Edit Request functionality can be fully completed.
+- John shared progress on the new Identity Provider (IDP) authentication branch, which supports Google Sign-In, Facebook, and LinkedIn authentication using a separate Cognito User Pool for testing.
+- Discussion on challenges with duplicate user creation when users authenticate through multiple identity providers, and the need to update backend user creation APIs before merging the new authentication flow into the main test branch.
+- John agreed to share the IDP test branch with Rashmi for testing and review once additional integration work is completed.
+- Team discussed new Admin Analytics APIs for dashboards but agreed that many dashboard visualizations may be more appropriate for the web application than the mobile app due to screen size limitations.
+- Current development priorities remain integrating My Requests, Request Details, Profile Skills, and other user-facing APIs before expanding administrative functionality.
+- Drashti requested future demonstrations of the latest Mobile App implementation during meetings to better track project progress while her development environment is being reconfigured.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 05/28/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- John provided an update on Task 281, which is functionally complete but currently blocked while waiting for backend APIs related to personal information and additional request fields.
+- Team discussed the current integration status of My Request, All Requests, and Get Request APIs in the mobile application.
+- The Edit Request functionality is partially implemented, allowing users to update the subject, description, and category-specific additional fields, while core request properties such as category remain immutable after creation.
+- Discussion on pagination support within request APIs using page and size parameters for efficient data retrieval.
+- Team reviewed admin-related APIs and agreed that advanced analytics and dashboard features are primarily intended for the web application rather than the mobile app due to UI complexity.
+- John discussed volunteer profile enhancements, including support for skills and general categories, and noted that backend updates are required to properly handle volunteers without assigned categories.
+- Drashti provided an update that she has continued coordinating with Project Managers to recruit additional Java developers, mobile developers, and QA testers, and expects further updates after the next Project Management meeting.
+- Team discussed opportunities to contribute to the Java backend once time permits, particularly for Request and Volunteer microservices.
+- Clarification was provided on the volunteer onboarding workflow, where profile completion progresses through multiple backend-managed stages before users can fully access volunteer features.
+- No major blockers beyond pending backend APIs were reported, and the meeting concluded with plans to continue frontend integration as backend services become available.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 05/21/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- John demonstrated the AWS API Gateway and Lambda architecture used by the backend, explaining how Java- and Python-based Lambda functions are integrated with API Gateway. 
+- Discussion on the Speech-to-Text translation Lambda, which uses Google Cloud Translation API to translate text from a base language (English) into a selected target language
+- John walked through the implementation of the new Contact Us API, explaining how requests are routed to different email groups (e.g., HR or Leadership) based on the selected inquiry reason. 
+- Demonstration of creating a new API Gateway resource, configuring POST methods, enabling CORS, connecting Lambda functions through proxy integration, and deploying APIs to a stage. 
+- Team discussed the use of Amazon Cognito authorization for securing APIs and when endpoints can temporarily be left unauthenticated during development and testing. 
+- Rashmi provided an update from the Project Managers meeting regarding efforts to recruit additional mobile developers, Java developers, and QA testers; however, finding available contributors remains challenging. 
+- John encouraged team members to contribute to the Java-based Request and Volunteer microservices, noting that additional backend APIs are needed to support upcoming mobile app features
+- Discussion on setting up the Java backend development environment, including application configuration, database connectivity, and collaboration with the Volunteer Team for onboarding. 
+
+---
+</details>
+
+<details>
+<summary>Meeting - 05/07/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- Drashti shared an update from the Project Managers meeting regarding the need for additional QA testers and mobile developers. A formal report outlining the team's status, requirements, and resource needs will be prepared and submitted for review.
+- John completed the Sign-Off API integration, including account removal from both Amazon Cognito and the application database by reusing backend logic from the web application.
+- John noted that implementing the Sign-Off functionality also resolved several related UI and application logic issues.
+- Rashmi is primarily supporting the MVP release for another project but continues to monitor the Mobile App project and assist with testing when needed.
+- Team discussed the current project roadmap, with the Web Application release taking priority, followed by the Mobile App release once backend APIs are finalized.
+- John shared that he has accepted a job offer in his home country and may relocate around August, while continuing to look for opportunities in the United States.
+- Team discussed React Native job opportunities and the importance of expanding cloud skills, particularly AWS services such as Cognito, Lambda, API Gateway, and Python-based serverless development.
+- Rashmi offered to help John learn additional AWS services and suggested scheduling a future knowledge-sharing session focused on AWS architecture and backend services.
+- No major project blockers were reported, and the meeting concluded with plans to continue development and prepare the team resource request.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 04/30/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Akash
+- Drashti
+
+### Topics Discussed:
+- Akash completed the State API integration and updated the UI to align with the latest web application behavior.
+- Next development task will focus on implementing the automatic subject creation feature, similar to the functionality available in the web application.
+- John completed work on the metadata API for the Help Request form, enabling a dynamic form that changes based on selected help categories.
+- Drashti reported that recruitment messages for additional developers and QA testers have not received any responses and plans to raise the requirement during the Project Management meeting.
+- Team discussed the current translation infrastructure supporting 12 languages and reviewed the language documentation available in the project Wiki.
+- Akash proposed creating an NPM package to centralize translation resources so both the web and mobile applications can reuse the same language files.
+- Akash explained that the existing Python translation script automatically generates translated JSON files from the English base files into supported languages, making it easier to maintain translations.
+- Team agreed that only functional application pages require translation in the mobile app, while static pages (e.g., Privacy Policy and Terms of Service) can remain managed separately in the web application.
+- Discussion on further separating translation files by feature (profiles, categories, static pages, etc.) to simplify maintenance and future integration with the shared translation package.
+- Team agreed to create follow-up tasks for translation refactoring and continue improving localization support across both web and mobile applications.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 04/23/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Akash
+- Drashti
+
+### Topics Discussed:
+- Drashti informed the team that she missed the previous meeting due to contributing to another group's MVP release, which is currently a high-priority effort.
+- John shared that recent work included completing updates related to the Admin Dashboard and data analytics features.
+- Akash completed testing of the Speech-to-Text integration and reported approximately 88.1% transcription accuracy compared to the original audio.
+- Audio file size is no longer an issue, with one-minute recordings remaining around 2.2 MB, well within the upload limit.
+- Akash updated the User Request page UI to correctly display the full transcribed text, resolving the previous description box truncation issue.
+- Team discussed the continued need for additional mobile developers and QA testers to support ongoing development and testing.
+- Drashti will post another recruitment message in the organization groups to attract more developers and QA volunteers.
+- No additional blockers were reported, and the meeting concluded with plans to continue testing and onboarding new contributors.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 04/09/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Akash
+- Drashti
+
+### Topics Discussed:
+- Akash provided an update on Task 226, continuing work on fixing the audio transcription feature.
+- The uploaded audio file size is now below 4.5 MB, but transcription output is still truncating longer responses despite the backend supporting larger text.
+- Team suspects the issue is related to the UI text input/display component rather than the transcription API.
+- Akash plans to increase the UI text limit (e.g., around 1000 characters) and verify whether the full transcription is displayed correctly.
+- Once the fix is completed, Akash will push the changes and request Rashmi to perform independent testing before closing Task 226.
+- No additional blockers were reported, and the meeting concluded with plans to continue testing and volunteer follow-up.
+
+---
+</details>
+
+<details>
+<summary>Meeting - 04/02/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Akash
+- Drashti
+
+### Topics Discussed:
+- Drashti summarized the previous meeting, noting that a new team member joined and was instructed to begin with environment setup.
+- John is continuing work on the Admin Dashboard, while Akash is working on the Google Speech-to-Text feature.
+- Drashti reported that three new volunteers are waiting to be assigned tasks and plans to follow up with them personally.
+- Team agreed that all new developers should begin with Task 147 (environment setup) before receiving additional development tasks.
+- Discussion on onboarding process for new contributors, emphasizing environment setup and attendance at team meetings.
+- Team reviewed the mobile app WhatsApp group and discussed removing inactive members to keep the group up to date.
+- Drashti will continue following up with inactive members and remove those who do not respond after onboarding attempts.
+- Discussion about the project manager role, including tracking task progress, taking meeting minutes, and coordinating communication across the team.
+- Team concluded with plans to continue onboarding new contributors and supporting cross-team learning opportunities.
+
+---
+</details>
+
 
 <details>
 <summary>Meeting - 03/19/2026</summary>
