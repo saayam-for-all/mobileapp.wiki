@@ -12,6 +12,33 @@ This documentation is publicly visible to maintain openness and facilitate colla
 - Every Thursday at 12 PM PST our Mobile App Team level meeting has been scheduled.
 
 <details>
+<summary>Meeting - 07/09/2026</summary>
+
+### Time:
+- 1:30 PST
+
+### Meeting Lead:
+- Drashti Chikhalia
+
+### Attendees:
+- Rashmi
+- John
+- Drashti
+
+### Topics Discussed:
+- John shared updates on Task 295, which has been completed and closed.
+- John is currently working on Task 293, focused on allowing users to customize or manually enter location input.
+- Team reviewed the Create Help Request location flow and discussed how location is currently handled in the UI.
+- Discussion clarified that the manually entered location is currently treated as a text/string field rather than being mapped to a full coordinate-based payload.
+- John confirmed that the location input is mainly implemented at the UI level and should work as a string field for request creation.
+- Drashti will follow up with Karthik and other inactive members who are not attending weekly meetings.
+- John confirmed that new contributors may need support during setup because the Mobile App environment is less straightforward than the Web App setup.
+- No major blockers were reported, and the meeting concluded with plans to continue onboarding follow-up and location-related development.
+
+---
+</details>
+
+<details>
 <summary>Meeting - 07/02/2026</summary>
 
 ### Time:
